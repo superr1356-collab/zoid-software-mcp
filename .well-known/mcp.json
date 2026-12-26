@@ -21,32 +21,4 @@
   "discovery": {
     "manifest": "https://zoid-discovery-hub.zoid-software.workers.dev/.well-known/mcp.json",
     "llmsTxt": "https://zoid-discovery-hub.zoid-software.workers.dev/llms.txt",
-    "hub": "https://zoid-discovery-hub.zoid-software.workers.dev/"
-  }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    "hub": "https://zoid-discovery-hub.zoid-software.worke
