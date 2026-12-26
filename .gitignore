@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+*.pem
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Wrangler local state
+.wrangler/
