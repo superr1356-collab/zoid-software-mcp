@@ -1,7 +1,13 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.superr1356-collab/zoid-software-data-tools",
-  "description": "Zoid Software data tools: Shopify store intel, B2B domain enrichment, URL to Markdown, email MX checks and SEO/llms.txt audits, via Apify MCP.",
+  "title": "Zoid Software Data Tools (via Apify MCP)",
+  "description": "Zoid Software tools via Apify MCP: Shopify intel, B2B enrichment, URL to Markdown, email MX, SEO.",
+  "repository": {
+    "url": "https://github.com/superr1356-collab/zoid-software-mcp",
+    "source": "github",
+    "id": "1512388217"
+  },
   "version": "1.0.0",
   "websiteUrl": "https://zoid-discovery-hub.zoid-software.workers.dev/",
   "remotes": [
