@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zoid-software": {
+      "url": "https://mcp.apify.com?tools=zoidsoftware/zoid-shopify-store-intel,zoidsoftware/zoid-b2b-domain-tech-enricher,zoidsoftware/zoid-url-to-llm-markdown,zoidsoftware/zoid-email-mx-verifier,zoidsoftware/zoid-sitemap-seo-auditor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
