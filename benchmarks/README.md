@@ -1,6 +1,6 @@
-# Zoid Software — Koerner JV Lead-Magnet Specimens (Dec 26, 2026)
+# Zoid Software — Public Benchmarks (Dec 2026)
 
-All three free lead-magnet specimens below were generated from **100% live HTTP, DNS-over-HTTPS, and public ATS API scans executed on December 26, 2026**. Zero rows are fabricated or interpolated; every row carries its exact `scanned_at_utc` timestamp.
+All three public live-scanned benchmarks below were generated from **100% live HTTP, DNS-over-HTTPS, and public ATS API scans executed on December 26, 2026**. Zero rows are fabricated or interpolated; every row carries its exact `scanned_at_utc` timestamp.
 
 ---
 
